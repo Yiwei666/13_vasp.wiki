@@ -117,6 +117,8 @@ Gamma         #  gamma centered
 
 # POSCAR
 
+⭐ **文件结构**
+
 ```
 O atom in a box
 1.0 ! universal scaling parameters
@@ -148,10 +150,15 @@ File Export Data 里，保存类型选择 VASP 即可。会生成一个 vasp 后
 
 # POTCAR
 
+⭐ **赝势文件选取**
+
 1. 建议都用 potpaw_PBE.54.tar.gz 最新的赝势更为准确，5.4 的赝势里包含了动能项，可以用一些特殊的泛函，比如 SCAN 。
 2. 如果有计算需要LDA 的赝势，建议用 Potpaw_LDA.54.tar.gz
 3. USPPPAW 两种赝势应该用哪一种呢？根据手册上建议，直接无视USPP 行了， USPP 可以说是之前计算机太差时候一种妥协方法，精度不好，现在已经很少用了。
 
+
+
+⭐:赝势文件生成:
 
 POTCAR 怎么生成：
 
