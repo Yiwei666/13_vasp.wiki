@@ -158,7 +158,19 @@ File Export Data 里，保存类型选择 VASP 即可。会生成一个 vasp 后
 
 
 
-⭐**赝势文件生成**
+⭐ ****
+
+根据[1](https://www.vasp.at/wiki/index.php/Available_PAW_potentials)[，VASP Portal提供了周期表中所有元素的投影增强波（PAW）赝势。这些赝势用于PAW方法，并存储在POTCAR文件中。每个元素的PAW赝势有多个版本可用。标准版本没有扩展名。_h扩展表示该赝势比标准赝势更硬，因此需要更大的能量截断。_s扩展表示该赝势比标准版本更软。_pv和_sv扩展表示将半芯态和价态视为价态（即对于V_pv，将半芯态和价态视为价态；对于V_sv，将半芯态和价态视为价态）。_d扩展的PAW文件将半芯态视为价态（对于Ga_d，将半芯态视为价态）](https://www.vasp.at/wiki/index.php/Available_PAW_potentials)[1](https://www.vasp.at/wiki/index.php/Available_PAW_potentials)。
+
+根据您的需求，您可以选择以下赝势：
+
+V：标准版本。
+V_pv：将半芯态和价态视为价态。
+V_sv：将半芯态和价态视为价态。
+V_sv_GW：将半芯态和价态视为价态。
+
+
+⭐ **赝势文件生成**
 
 POTCAR 怎么生成：
 
