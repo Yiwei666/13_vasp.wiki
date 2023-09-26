@@ -42,6 +42,9 @@ coordinates
 
 
 
+用vesta 可以非常方便的生成 POSCAR比如我们把上节课下载好的Al2O3.cif 文件拖到 vesta 里。
+File Export Data 里，保存类型选择 VASP 即可。会生成一个 vasp 后缀的文件，我们只需要把文件名重命名为 POSCAR 即可
+
 
 # POTCAR
 
