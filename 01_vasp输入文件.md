@@ -158,7 +158,7 @@ File Export Data 里，保存类型选择 VASP 即可。会生成一个 vasp 后
 
 
 
-⭐:赝势文件生成:
+⭐**赝势文件生成**
 
 POTCAR 怎么生成：
 
@@ -183,6 +183,8 @@ cat ~/bin/pbe54/Al/POTCAR ~/bin/pbe54/O/POTCAR > POTCAR
 POTCAR 中的元素顺序一定要和 POSCAR 保持一致 否则计算会出错。
 
 
-**参考资料**
+
+
+# 参考资料
 
 https://lvaspthw.readthedocs.io/en/latest/LVASPTHW/Ex_07/
