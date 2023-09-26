@@ -1,5 +1,29 @@
 # 输入文件
 
+```
+INCAR      in    **
+STOPCAR    in
+stout      out
+POTCAR     in     **
+KPOINTS    in     **
+IBZKPT     out
+POSCAR     in     **
+CONTCAR    out
+CHGCAR     in/out
+CHG        out
+WAVECAR    in/out
+TMPCAR     in/out
+EIGENVAL   out
+DOSCAR     out
+PROCAR     out
+OSZICAR    out
+PCDAT      out
+XDATCAR    out
+LOCPOT     out
+ELFCAR     out
+PROOUT     out
+```
+
 * 对于VASP计算来说，INCAR ， KPOINTS， POSCAR 和POTCAR 是必不可少的输入文件，必须有
 
    * INCAR 告诉VASP算什么，怎么算。
