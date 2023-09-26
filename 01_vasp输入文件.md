@@ -45,9 +45,27 @@ coordinates
 
 # POTCAR
 
-```
+POTCAR 怎么生成：
+
+下面是普适的方法，在 linux 服务器里操作。其他的用脚本自动生成的放法很多，可以自己研究。
+
+第一步，把官网下载的赝势文件解压到到 ~/bin 目录，方法：
 
 ```
+1) potpaw_PBE.54.tar.gz 上传到服务器的 ~/bin 目录。
+2) cd ~/bin
+3) mkdir pbe54
+4) cp potpaw_PBE.54.tar.gz ./pbe54
+5) cd ./pbe54
+6) tar -zxvf potpaw_PBE.54.tar.gz
+```
+
+第二步，生成赝势文件，统一格式，比如我的POSCAR 里有 Al O 两种元素：
+
+```bash
+cat ~/bin/pbe54/Al/POTCAR ~/bin/pbe54/O/POTCAR > POTCAR
+```
+POTCAR 中的元素顺序一定要和 POSCAR 保持一致 否则计算会出错。
 
 
 **参考资料**
