@@ -92,6 +92,66 @@ VASP中的INCAR文件包含了许多关键词和选项，用于控制计算的�
 
 这只是一小部分INCAR中可用的关键词。VASP提供了丰富的选项，可以根据研究需要调整这些参数。正确设置这些参数对于获得准确的计算结果至关重要。
 
+🟢 **关于V2PC的静态自洽计算**
+
+- Materials project给出的INCAR文件
+
+```
+ALGO = Normal
+EDIFF = 1e-05
+ENCUT = 520
+IBRION = -1
+ISIF = 3
+ISMEAR = -5
+ISPIN = 2
+KPAR = 8
+LAECHG = True
+LASPH = True
+LCHARG = True
+LORBIT = 11
+LREAL = Auto
+LVHAR = True
+LWAVE = False
+MAGMOM = 4*0.003 4*-0.0
+NELM = 100
+NPAR = 4
+NSW = 0
+PREC = Accurate
+SIGMA = 0.05
+SYSTEM = Mp-8044
+```
+
+- vaspkit输出的INCAR文件
+
+```
+Global Parameters
+ISTART =  1            (Read existing wavefunction, if there)
+ISPIN  =  1            (Non-Spin polarised DFT)
+# ICHARG =  11         (Non-self-consistent: GGA/LDA band structures)
+LREAL  = .FALSE.       (Projection operators: automatic)
+# ENCUT  =  400        (Cut-off energy for plane wave basis set, in eV)
+# PREC   =  Accurate   (Precision level: Normal or Accurate, set Accurate when perform structure lattice relaxation calculation)
+LWAVE  = .TRUE.        (Write WAVECAR or not)
+LCHARG = .TRUE.        (Write CHGCAR or not)
+ADDGRID= .TRUE.        (Increase grid, helps GGA convergence)
+# LVTOT  = .TRUE.      (Write total electrostatic potential into LOCPOT or not)
+# LVHAR  = .TRUE.      (Write ionic + Hartree electrostatic potential into LOCPOT or not)
+# NELECT =             (No. of electrons: charged cells, be careful)
+# LPLANE = .TRUE.      (Real space distribution, supercells)
+# NWRITE = 2           (Medium-level output)
+# KPAR   = 2           (Divides k-grid into separate groups)
+# NGXF    = 300        (FFT grid mesh density for nice charge/potential plots)
+# NGYF    = 300        (FFT grid mesh density for nice charge/potential plots)
+# NGZF    = 300        (FFT grid mesh density for nice charge/potential plots)
+ 
+Static Calculation
+ISMEAR =  0            (gaussian smearing method)
+SIGMA  =  0.05         (please check the width of the smearing)
+LORBIT =  11           (PAW radii for projected DOS)
+NEDOS  =  2001         (DOSCAR points)
+NELM   =  60           (Max electronic SCF steps)
+EDIFF  =  1E-08        (SCF energy convergence, in eV)
+```
 
 # KPOINTS
 
