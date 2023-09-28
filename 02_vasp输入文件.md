@@ -70,6 +70,13 @@ VASP中的INCAR文件包含了许多关键词和选项，用于控制计算的�
     * 含义：控制计算中的Fermi-Dirac分布和σ参数。
     * 说明：ISMEAR定义了Fermi-Dirac分布的类型（例如，0表示无分布，-1表示Gaussian分布），而SIGMA则是Fermi-Dirac分布的宽度参数，用于控制电子温度。
 
+ISMEAR用于控制Methfessel-Paxton方法的展宽方式。以下是各个取值的意义：  
+ISMEAR = 0：高斯展宽方式。  
+ISMEAR = -1：费米展宽方式。  
+ISMEAR = N (N > 0)：Methfessel-Paxton展宽方式，其中N为展宽的阶数。  
+这些取值的选择通常取决于体系的性质和计算目标。例如，对于不知道体系是绝缘体、半导体还是金属的情况，建议使用ISMEAR = 0和SIGMA = 0.03-0.05。对于半导体或绝缘体，建议使用足够多的k点并选择ISMEAR = -5。对于金属，可以使用ISMEAR = 1或ISMEAR = 2以及适当的SIGMA = 0.2。
+
+
 * IBRION 和 ISIF：
     * 含义：结构优化算法和力的计算。
     * 说明：IBRION定义了结构优化算法的类型（例如，0表示不进行优化，2表示弛豫能量最小化），而ISIF定义了哪些晶格参数需要被优化。
