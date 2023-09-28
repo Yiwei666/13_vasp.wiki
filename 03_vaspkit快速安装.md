@@ -24,7 +24,11 @@ cp -f how_to_set_environment_variable  ~/.vaspkit
 ls -a
 ```
 
-4. 
+4. 编辑配置文件，指定赝势路径、python路径等
+
+```
+vi ~/.vaspkit
+```
 
 
 
