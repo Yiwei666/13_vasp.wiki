@@ -12,7 +12,7 @@ wget -O vaspkit.1.4.1.linux.x64.tar.gz https://sourceforge.net/projects/vaspkit/
 tar -zxvf vaspkit.1.4.1.linux.x64.tar.gz
 ```
 
-3. 将解压缩目录中的配置文件`how_to_set_environment_variable`复制到当前用户的家目录下`~/.vaspkit`，如果当前用户为root，则家目录位于`root`
+3. 将解压缩目录中的配置文件`how_to_set_environment_variable`复制到当前用户的家目录下`~/.vaspkit`，如果当前用户为root，则家目录位于`/root`
 
 ```
 cp -f how_to_set_environment_variable  ~/.vaspkit
