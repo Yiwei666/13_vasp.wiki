@@ -104,28 +104,29 @@ ISMEAR = N (N > 0)：Methfessel-Paxton展宽方式，其中N为展宽的阶数�
 - Materials project给出的INCAR文件
 
 ```
-ALGO = Normal
-EDIFF = 1e-05
-ENCUT = 520
-IBRION = -1
-ISIF = 3
-ISMEAR = -5
-ISPIN = 2
-KPAR = 8
-LAECHG = True
-LASPH = True
-LCHARG = True
-LORBIT = 11
-LREAL = Auto
-LVHAR = True
-LWAVE = False
-MAGMOM = 4*0.003 4*-0.0
-NELM = 100
-NPAR = 4
-NSW = 0
-PREC = Accurate
-SIGMA = 0.05
-SYSTEM = Mp-8044
+ALGO = Normal  # 算法用于电子优化
+EDIFF = 1e-05  # 能量收敛标准
+ENCUT = 520    # 截断能
+IBRION = -1    # 禁用离子优化
+ISIF = 3       # 启用晶胞和离子优化
+ISMEAR = -5    # Fermi展宽方式，适用于半导体或绝缘体
+ISPIN = 2      # 启用自旋极化计算
+KPAR = 8       # 并行计算中的k点分组数目
+LAECHG = True  # 计算投影态密度时，计算电荷密度差异
+LASPH = True   # 启用局域球近似
+LCHARG = True  # 计算电荷密度
+LORBIT = 11    # 输出轨道信息到PROCAR文件
+LREAL = Auto   # 自动选择投影算法的精度
+LVHAR = True   # 计算势能哈密顿量
+LWAVE = False  # 不计算波函数
+MAGMOM = 4*0.003 4*-0.0  # 磁矩设置，这里设置了两个原子的磁矩，每个原子有四个轨道，其中两个轨道的磁矩为0.003，另外两个轨道的磁矩为0.0
+NELM = 100     # 最大迭代次数
+NPAR = 4       # 并行计算中处理一个轨道的核心数目
+NSW = 0        # 禁用离子步骤
+PREC = Accurate    # 高精度计算模式
+SIGMA = 0.05   # Fermi展宽方式中的展宽值
+SYSTEM = Mp-8044   # 系统名称，用于输出文件命名等目的
+
 ```
 
 - vaspkit输出的INCAR文件
