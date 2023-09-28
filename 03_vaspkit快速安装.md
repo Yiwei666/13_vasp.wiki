@@ -1,12 +1,12 @@
 # 安装步骤
 
-1. 使用wget下载vaspkit的安装包到自定义的目录
+**1. 使用wget下载vaspkit的安装包到自定义的目录**
 
 ```
 wget -O vaspkit.1.4.1.linux.x64.tar.gz https://sourceforge.net/projects/vaspkit/files/Binaries/vaspkit.1.4.1.linux.x64.tar.gz/download
 ```
 
-2. 对安装包进行解压缩
+**2. 对安装包进行解压缩**
 
 ```
 tar -zxvf vaspkit.1.4.1.linux.x64.tar.gz
@@ -36,7 +36,7 @@ tar -zxvf vaspkit.1.4.1.linux.x64.tar.gz
 ```
 
 
-3. 将解压缩目录中的配置文件`how_to_set_environment_variable`复制到当前用户的家目录下`~/.vaspkit`，如果当前用户为root，则家目录位于`/root`。使用`cd`命令可以直接进入家目录
+**3. 将解压缩目录中的配置文件`how_to_set_environment_variable`复制到当前用户的家目录下`~/.vaspkit`，如果当前用户为root，则家目录位于`/root`。使用`cd`命令可以直接进入家目录**
 
 ```
 cp -f how_to_set_environment_variable  ~/.vaspkit
@@ -48,7 +48,7 @@ cp -f how_to_set_environment_variable  ~/.vaspkit
 ls -a
 ```
 
-4. 编辑配置文件，指定赝势路径、python路径等
+**4. 编辑配置文件，指定赝势路径、python路径等**
 
 ```
 vi ~/.vaspkit
@@ -211,7 +211,7 @@ xkcd_randomness               =     2                              # float type 
 
 ```
 
-5. 将vaspkit添加到环境变量中
+**5. 将vaspkit添加到环境变量中**
 
 ```
 vi ~/.bashrc
@@ -229,9 +229,44 @@ export PATH=/home/01_html/31_vaspkit/vaspkit.1.4.1/bin/:$PATH
 source ~/.bashrc
 ```
 
-6. 启动vaspkit
+**6. 启动vaspkit**
 
 在终端中输入`vaspkit`命令即可启动
+
+```
+            \\\///         
+           / _  _ \         Hey, you must know what you are doing.
+         (| (o)(o) |)       Otherwise you might get wrong results.
+ o-----.OOOo--()--oOOO.------------------------------------------o
+ |         VASPKIT Standard Edition 1.4.1 (26 Apr. 2023)         |
+ |         Core Developer: Vei WANG (wangvei@icloud.com)         |
+ |      Main Contributors: Gang TANG, Nan XU & Jin-Cheng LIU     |
+ |  Online Tutorials Available on Website: https://vaspkit.com   |
+ o-----.oooO-----------------------------------------------------o
+        (   )   Oooo.                          VASPKIT Made Simple
+         \ (    (   )     
+          \_)    ) /      
+                (_/       
+ ===================== Structural Utilities ======================
+ 1)  VASP Input-Files Generator    2)  Mechanical Properties      
+ 3)  K-Path for Band-Structure     4)  Structure Editor           
+ 5)  Catalysis-ElectroChem Kit     6)  Symmetry Analysis          
+ 7)  Materials Databases           8)  Advanced Structure Models  
+ ===================== Electronic Utilities ======================
+ 11) Density-of-States             21) Band-Structure             
+ 23) 3D Band-Structure             25) Hybrid-DFT Band-Structure  
+ 26) Fermi-Surface                 28) Band-Structure Unfolding   
+ 31) Charge-Density Analysis       42) Potential Analysis         
+ 51) Wave-Function Analysis        62) Magnetic Properties        
+ 65) Spin-Texture                  68) Transport Properties       
+ ======================== Misc Utilities =========================
+ 71) Optical Properties            72) Molecular-Dynamics Kit     
+ 74) User Interface                78) VASP2other Interface       
+ 91) Semiconductor Kit             92) 2D-Material Kit            
+ 0)  Quit                                                         
+ ------------>>
+```
+
 
 
 # 参考资料
