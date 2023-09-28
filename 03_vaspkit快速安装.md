@@ -18,7 +18,7 @@ tar -zxvf vaspkit.1.4.1.linux.x64.tar.gz
 cp -f how_to_set_environment_variable  ~/.vaspkit
 ```
 
-注意：~/.vaspkit是隐藏文件，需要使用如下命令才能列出
+注意：`~/.vaspkit` 是隐藏文件，需要使用如下命令才能列出
 
 ```
 ls -a
