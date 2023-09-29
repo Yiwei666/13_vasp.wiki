@@ -220,7 +220,7 @@ vi ~/.bashrc
 添加vaspkit的bin路径
 
 ```
-export PATH=/home/01_html/31_vaspkit/vaspkit.1.4.1/bin/:$PATH
+export PATH="/home/01_html/31_vaspkit/vaspkit.1.4.1/bin/:$PATH"
 ```
 
 然后更新
