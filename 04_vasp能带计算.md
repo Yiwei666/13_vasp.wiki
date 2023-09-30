@@ -27,6 +27,34 @@ CHGCAR文件包含了系统的电荷密度信息，它记录了每个原子周�
 
 在自洽计算中，只需要对少量的K点进行计算即可得到准确的电子结构信息。然而，在能带计算中，为了更全面地描述电子能带结构，需要对更多的K点进行计算。通过增加K点数目，可以更好地揭示体系中电子的行为和性质。
 
+- **V2PC静态自洽计算INCAR文件**
+
+
+```
+ALGO = Normal
+EDIFF = 1e-05
+ENCUT = 520
+IBRION = -1
+ISIF = 3
+ISMEAR = -5
+ISPIN = 2
+KPAR = 8
+LAECHG = True
+LASPH = True
+LCHARG = True
+LORBIT = 11
+LREAL = Auto
+LVHAR = True
+LWAVE = False
+MAGMOM = 4*0.003 4*-0.0
+NELM = 100
+NPAR = 4
+NSW = 0
+PREC = Accurate
+SIGMA = 0.05
+SYSTEM = Mp-8044
+```
+
 
 # vaspkit输出高对称性KPOINTS文件
 
