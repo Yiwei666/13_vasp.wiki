@@ -163,10 +163,20 @@ vaspkit --> 3 --> 303
 ```
 
 
-- vaspkit生成文件
+- vaspkit生成文件目录
 
+```
+.
+├── HIGH_SYMMETRY_POINTS
+├── INCAR
+├── KPATH.in
+├── POSCAR
+├── POTCAR
+├── PRIMCELL.vasp
+└── SYMMETRY
+```
 
-
+注意：将PRIMCELL.vasp 改名为 POSCAR文件，将KPATH.in改名为KPOINTS文件
 
 # 能带计算
 
