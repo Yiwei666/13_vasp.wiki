@@ -93,6 +93,21 @@ Gamma
 vaspkit --> 3 --> 303
 ```
 
+
+- **vaspkit生成文件目录**
+
+```
+.
+├── HIGH_SYMMETRY_POINTS
+├── INCAR
+├── KPATH.in
+├── POSCAR
+├── POTCAR
+├── PRIMCELL.vasp
+└── SYMMETRY
+```
+
+
 - 终端显示目录
 
 ```
@@ -173,26 +188,77 @@ vaspkit --> 3 --> 303
 
 ```
 
-
-- vaspkit生成文件目录
-
-```
-.
-├── HIGH_SYMMETRY_POINTS
-├── INCAR
-├── KPATH.in
-├── POSCAR
-├── POTCAR
-├── PRIMCELL.vasp
-└── SYMMETRY
-```
-
 **注意：将PRIMCELL.vasp 改名为 POSCAR文件，将KPATH.in改名为KPOINTS文件**
+
+
 
 # 能带计算
 
+- **用于能带非自洽计算的INCAR文件模板**
 
+```
+ALGO = Normal
+EDIFF = 1e-05
+ENCUT = 520
+IBRION = -1
+ISIF = 3
 
+# ISMEAR = -5
+ISMEAR = 0
+
+ISPIN = 2
+
+ICHARG = 11
+
+KPAR = 8
+LAECHG = True
+LASPH = True
+
+# LCHARG = True
+LCHARG = .FALSE.
+
+LORBIT = 11
+LREAL = Auto
+LVHAR = True
+LWAVE = False
+MAGMOM = 8*-0.0
+NELM = 100
+NPAR = 4
+NSW = 0
+PREC = Accurate
+SIGMA = 0.05
+SYSTEM = Mp-3732
+
+```
+
+- **vasp能带计算完成后输出文件目录**
+
+```
+.
+├── AECCAR0
+├── AECCAR1
+├── AECCAR2
+├── CHG
+├── CHGCAR
+├── CONTCAR
+├── DOSCAR
+├── EIGENVAL
+├── INCAR
+├── KPOINTS
+├── LOCPOT
+├── OSZICAR
+├── OUTCAR
+├── PCDAT
+├── POSCAR
+├── POTCAR
+├── PROCAR
+├── REPORT
+├── slurm-2675659.out
+├── sub.sh
+├── vasprun.xml
+├── WAVECAR
+└── XDATCAR
+```
 
 
 
