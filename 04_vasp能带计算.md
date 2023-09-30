@@ -1,5 +1,7 @@
 # 能带计算基本流程
 
+- **计算流程**
+
 1. Materials project获取POSCAR、INCAR等文件
 1. 静态自洽计算获取CHGCAR文件
 1. vaspkit导出高对称性 KPOINTS 和 POSCAR 文件
@@ -7,6 +9,9 @@
 1. vaspkit导出BAND.dat、KLABELS和BAND_GAP等文件
 1. origin绘制能带
 
+- **注意事项**
+
+1. 能带计算的KPOINTS与普通计算的KPOINTS不一样，通常需要第一布里渊区内的一条或几条高对称点路径来计算能带性质。传统的做法是通过[SeeK-Path网站](https://www.materialscloud.org/tools/seekpath/)或者Material Studio软件获得晶体倒易空间第一布里渊区内的高对称点，再通过脚本插值生成高对称点路径上的K点，得到满足要求的KPOINTS。
 
 
 # 静态自恰计算(SCF)
