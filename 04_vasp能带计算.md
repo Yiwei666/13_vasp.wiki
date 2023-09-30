@@ -6,11 +6,7 @@
 1. 按照POSCAR中元素顺序生成POTCAR文件
 1. 静态自洽计算获取CHGCAR文件
 1. vaspkit导出高对称性 KPOINTS 和 基于 Primitive Cell 的 POSCAR 文件
-```
-vaspkit --> 3 --> 303
-```
 1. 修改INCAR文件，提交vasp计算能带任务
-
 1. vaspkit导出BAND.dat、KLABELS和BAND_GAP等文件
 1. origin绘制能带
 
@@ -77,6 +73,97 @@ Gamma
 
 
 # vaspkit输出高对称性KPOINTS文件
+
+- **操作步骤**
+
+在含有POSCAR文件的目录下执行以下命令
+
+```
+vaspkit --> 3 --> 303
+```
+
+- 终端显示目录
+
+```
+===================== Structural Utilities ======================
+ 1)  VASP Input-Files Generator    2)  Mechanical Properties      
+ 3)  K-Path for Band-Structure     4)  Structure Editor           
+ 5)  Catalysis-ElectroChem Kit     6)  Symmetry Analysis          
+ 7)  Materials Databases           8)  Advanced Structure Models  
+ ===================== Electronic Utilities ======================
+ 11) Density-of-States             21) Band-Structure             
+ 23) 3D Band-Structure             25) Hybrid-DFT Band-Structure  
+ 26) Fermi-Surface                 28) Band-Structure Unfolding   
+ 31) Charge-Density Analysis       42) Potential Analysis         
+ 51) Wave-Function Analysis        62) Magnetic Properties        
+ 65) Spin-Texture                  68) Transport Properties       
+ ======================== Misc Utilities =========================
+ 71) Optical Properties            72) Molecular-Dynamics Kit     
+ 74) User Interface                78) VASP2other Interface       
+ 91) Semiconductor Kit             92) 2D-Material Kit            
+ 0)  Quit                                                         
+ ------------>>
+3
+ ===================== K-Path Options ============================
+ 301) 1D Structure                                                
+ 302) 2D Structure                                                
+ 303) Bulk Structure                                              
+ 304) K-Path for Wannier90 Code                                   
+ 305) K-Path for Phonopy Code                                     
+ 306) K-Path for CP2K Code                                        
+ 309) Visualize K-Path in First Brillouin Zone                    
+ 
+ 0) Quit                                                          
+ 9) Back                                                          
+ ------------>>
+303
+ +---------------------------- Tip ------------------------------+
+     See An Example in vaspkit/examples/seek_kpath/GaAs_bulk.        
+  The suggested K-Path is only for the standardized primtive cell.
+ +---------------------------------------------------------------+
+ -->> (01) Reading Structure from POSCAR File...
+ +-------------------------- Summary ----------------------------+
+                           Prototype: ABC2
+           Total Atoms in Input Cell:   8
+     Lattice Constants in Input Cell:   3.205   3.205  11.264
+        Lattice Angles in Input Cell:  90.000  90.000 120.000
+       Total Atoms in Primitive Cell:   8
+ Lattice Constants in Primitive Cell:   3.205   3.205  11.264
+    Lattice Angles in Primitive Cell:  90.000  90.000 120.000
+                      Crystal System: Hexagonal
+                       Crystal Class: 6/mmm
+                     Bravais Lattice: hP
+            Extended Bravais Lattice: hP2
+                  Space Group Number: 194
+                         Point Group: 27 [ D6h ]
+                       International: P6_3/mmc
+                 Symmetry Operations:  24
+                    Suggested K-Path: (shown in the next line)
+ [ GAMMA-M-K-GAMMA-A-L-H-A|L-M|H-K ]
+ +---------------------------------------------------------------+
+ -->> (02) Written HIGH_SYMMETRY_POINTS File for Reference.
+ -->> (03) Written PRIMCELL.vasp file.
+ -->> (04) Written KPATH.in File for Band-Structure Calculation.
+ o----------------------------WARNING----------------------------o
+ | Do NOT forget to copy PRIMCELL.vasp to POSCAR unless you know |
+ |   what you are doing. Otherwise you might get wrong results!  |
+ o---------------------------------------------------------------o
+ -->> (05) Written INCAR file!
+ +-------------------------- Summary ----------------------------+
+ POTCAR Type: PBE
+ Number of Elements: 3
+ POTCAR File No.1: [ POTCAR_Ti_sv ], Valence Electron: 12.0
+ POTCAR File No.2: [ POTCAR_C ], Valence Electron: 4.0
+ POTCAR File No.3: [ POTCAR_S ], Valence Electron: 6.0
+ Total Atoms: 8
+ Total Valence Electrons: 68.0
+ +---------------------------------------------------------------+
+ -->> (06) Written POTCAR File with the Recommended Potential!
+
+```
+
+
+- vaspkit生成文件
 
 
 
