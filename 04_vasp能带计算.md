@@ -1,3 +1,13 @@
+# 能带计算基本流程
+
+1. 静态自洽计算获取CHGCAR文件
+2. vaspkit导出高对称性KPOINTS文件
+3. 修改INCAR文件，提交vasp计算能带任务
+4. vaspkit导出BAND.dat、KLABELS和BAND_GAP等文件
+5. origin绘制能带
+
+
+
 # 静态自恰计算(SCF)
 
 - **为什么使用vasp进行能带计算之前需要先静态自洽计算，获得CHGCAR文件?**
