@@ -5,11 +5,12 @@
 1. Materials project获取POSCAR、INCAR等文件
 1. 按照POSCAR中元素顺序生成POTCAR文件
 1. 静态自洽计算获取CHGCAR文件
-1. vaspkit导出高对称性 KPOINTS 和 POSCAR 文件
+1. vaspkit导出高对称性 KPOINTS 和 基于 Primitive Cell 的 POSCAR 文件
 ```
 vaspkit --> 3 --> 303
 ```
 1. 修改INCAR文件，提交vasp计算能带任务
+
 1. vaspkit导出BAND.dat、KLABELS和BAND_GAP等文件
 1. origin绘制能带
 
