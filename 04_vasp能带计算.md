@@ -264,6 +264,7 @@ SYSTEM = Mp-3732
 
 # 参考资料
 
-
+- DFT能带计算：http://vaspkit.cn/index.php/27.html
+- VASP+vaspkit计算能带结构+态密度：https://zhuanlan.zhihu.com/p/526969630
 
 
