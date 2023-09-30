@@ -55,6 +55,16 @@ SIGMA = 0.05
 SYSTEM = Mp-8044
 ```
 
+- **V2PC静态自洽计算KPOINTS文件**
+
+```
+Automatic kpoint scheme
+0
+Gamma
+9 9 2
+```
+
+
 
 # vaspkit输出高对称性KPOINTS文件
 
