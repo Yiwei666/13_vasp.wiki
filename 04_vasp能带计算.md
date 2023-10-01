@@ -359,7 +359,11 @@ K-Label    Coordinate of high-symmetry k-point in band-structure plots
 * Tip: Please label each high symmetry point in KPOINTS (KPATH.in) file. Otherwise, they will be identified as 'XX' in KLABELS file
 ```
 
+- **origin绘图**
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Yiwei666/13_vasp/main/image/band_gap.png" alt="Image Description" width="700">
+</p>
 
 
 # 参考资料
