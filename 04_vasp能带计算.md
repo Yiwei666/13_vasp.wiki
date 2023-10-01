@@ -308,6 +308,35 @@ SYSTEM = Mp-3732
 # VASPKIT导出能带作图数据
 
 
+- **操作流程**
+
+```
+vaspkit --> 21 --> 211
+```
+
+- **输入文件和输出文件**
+
+输入文件：INCAR，DOSCAR，POSCAR，EIGENVAL 和 KPOINTS
+
+```
+ -->> (01) Reading Input Parameters From INCAR File...
+ +---------------------------------------------------------------+
+ |       >>> The Fermi Energy will be set to zero eV <<<         |
+ +---------------------------------------------------------------+
+ -->> (02) Reading Fermi-Energy from DOSCAR File...
+ -->> (03) Reading Structure from POSCAR File...
+ -->> (04) Reading Energy-Levels From EIGENVAL File...
+ -->> (05) Reading K-Path From KPOINTS File...
+```
+
+输出文件：KLABELS，BAND.dat，REFORMATTED_BAND_UP/DW.dat 和 KLINES.dat
+
+```
+ -->> (06) Written KLABELS File!
+ -->> (07) Written BAND.dat File!
+ -->> (08) Written REFORMATTED_BAND_UP/DW.dat Files!
+ -->> (09) Written KLINES.dat File!
+```
 
 
 # 参考资料
