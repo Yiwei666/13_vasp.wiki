@@ -30,6 +30,39 @@
     sub.sh        # 超算提交脚本
 ```
 
+- **静态自恰计算输出文件**
+
+```
+.
+├── AECCAR0
+├── AECCAR1
+├── AECCAR2
+├── CHG
+├── CHGCAR
+├── CONTCAR
+├── DOSCAR
+├── EIGENVAL
+├── IBZKPT
+├── INCAR
+├── KPOINTS
+├── LOCPOT
+├── OSZICAR
+├── OUTCAR
+├── PCDAT
+├── POSCAR
+├── POTCAR
+├── PROCAR
+├── REPORT
+├── slurm-2675593.out
+├── sub.sh
+├── vasprun.xml
+├── WAVECAR
+└── XDATCAR
+
+```
+
+
+
 - **为什么使用vasp进行能带计算之前需要先静态自洽计算，获得CHGCAR文件?**
 
 在进行能带计算之前进行静态自洽计算并获得CHGCAR文件的原因主要是为了提供初始的电荷密度分布。
