@@ -436,5 +436,6 @@ K-Label    Coordinate of high-symmetry k-point in band-structure plots
 
 - DFT能带计算：http://vaspkit.cn/index.php/27.html
 - VASP+vaspkit计算能带结构+态密度：https://zhuanlan.zhihu.com/p/526969630
+- VASP vaspkit Origin 画能带图：https://zhuanlan.zhihu.com/p/564983969
 
 
