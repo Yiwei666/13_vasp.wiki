@@ -359,10 +359,30 @@ K-Label    Coordinate of high-symmetry k-point in band-structure plots
 * Tip: Please label each high symmetry point in KPOINTS (KPATH.in) file. Otherwise, they will be identified as 'XX' in KLABELS file
 ```
 
+- **BAND_GAP**
+
+```
+            Spin Channel:     <UP>       <DOWN>      <TOTAL>
+           Band Gap (eV):    0.0009      0.0009      0.0009
+  Eigenvalue of VBM (eV):    6.1956      6.1956      6.1956
+  Eigenvalue of CBM (eV):    6.1965      6.1965      6.1965
+       Fermi Energy (eV):    6.1958      6.1958      6.1958
+   Highest-Occupied Band:        20        20          20
+  Lowest-Unoccupied Band:        20        20          20
+    Location of VBM (UP):    0.0263      0.0000      0.5000
+    Location of CBM (UP):    0.0175      0.0175      0.5000
+    Location of VBM (DW):    0.0263      0.0000      0.5000
+    Location of CBM (DW):    0.0175      0.0175      0.5000
+    Location of VBM (TO):    0.0263      0.0000      0.5000
+    Location of CBM (TO):    0.0175      0.0175      0.5000
+ ** Notice: A tiny gap implies your system might be metallic. **
+```
+
+
 - **origin绘图**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Yiwei666/13_vasp/main/image/band_gap.png" alt="Image Description" width="700">
+  <img src="https://raw.githubusercontent.com/Yiwei666/13_vasp/main/image/band_gap.png" alt="Image Description" width="1000">
 </p>
 
 
