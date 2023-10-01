@@ -1,9 +1,14 @@
 # 计算流程
-
-1. 能带计算
-2. 态密度计算
+1. 自洽计算获取CHGCAR文件
+1. vaspkit获取KPOINTS文件
+1. 能带非自洽计算（非必要，可选）
+1. 态密度计算
+1. vaspkit后处理态密度数据
+1. origin绘图
 
 # 态密度计算
+
+态密度计算需要如下文件：INCAR、POSCAR、POTCAR、KPOINTS、CHGCAR，上述文件中除INCAR文件外，其余文件与能带计算均相同。
 
 - **INCAR输入文件**
 
