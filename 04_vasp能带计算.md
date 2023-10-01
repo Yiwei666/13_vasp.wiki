@@ -338,6 +338,12 @@ vaspkit --> 21 --> 211
  -->> (09) Written KLINES.dat File!
 ```
 
+# origin绘制能带
+
+
+
+
+
 
 # 参考资料
 
