@@ -381,6 +381,8 @@ K-Label    Coordinate of high-symmetry k-point in band-structure plots
 
 - **origin绘图**
 
+将BAND.dat文件拖入到origin中，设置横坐标的刻度和标签，如下所示。横坐标的范围和K点信息可以参考KLABELS文件中的内容
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Yiwei666/13_vasp/main/image/band_gap.png" alt="Image Description" width="1000">
 </p>
