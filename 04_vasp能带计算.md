@@ -340,7 +340,24 @@ vaspkit --> 21 --> 211
 
 # origin绘制能带
 
+- **KLABELS文件内容**
 
+```
+K-Label    Coordinate of high-symmetry k-point in band-structure plots 
+       GAMMA       0.000
+           M       1.132
+           K       1.786
+       GAMMA       3.093
+           A       3.371
+           L       4.503
+           H       5.157
+         A|L       6.464
+         M|H       6.743
+           K       7.022
+ 
+ 
+* Tip: Please label each high symmetry point in KPOINTS (KPATH.in) file. Otherwise, they will be identified as 'XX' in KLABELS file
+```
 
 
 
