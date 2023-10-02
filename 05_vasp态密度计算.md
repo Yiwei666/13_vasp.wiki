@@ -88,11 +88,40 @@ NEDOS  = 801   #这个应该是DOS的采点个数，弄高一点无所谓。
 
 # vaspkit后处理态密度数据
 
+- **操作流程**
 
+```
+vaspkit --> 11 --> 113
+```
+
+- **vaspkit读取文件和输出文件**
+
+读取文件：INCAR，DOSCAR，POSCAR 等文件
+
+```
+ -->> (01) Reading Input Parameters From INCAR File...
+ +---------------------------------------------------------------+
+ |       >>> The Fermi Energy will be set to zero eV <<<         |
+ +---------------------------------------------------------------+
+ -->> (02) Reading Fermi-Energy from DOSCAR File...
+ -->> (03) Reading DOS Data From DOSCAR File...
+ -->> (04) Reading Structure from POSCAR File...
+```
+
+输出文件：各种元素的 PDOS_V_UP/DW.dat 和 IPDOS_V_UP/DW.dat
+
+```
+ -->> (05) Written PDOS_V_UP/DW.dat Files!
+ -->> (06) Written IPDOS_V_UP/DW.dat Files!
+ -->> (07) Written PDOS_P_UP/DW.dat Files!
+ -->> (08) Written IPDOS_P_UP/DW.dat Files!
+ -->> (09) Written PDOS_C_UP/DW.dat Files!
+ -->> (10) Written IPDOS_C_UP/DW.dat Files!
+```
 
 
 
 # 参考资料
 
-
+- VASP+vaspkit计算能带结构+态密度：https://zhuanlan.zhihu.com/p/526969630
 
