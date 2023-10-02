@@ -2,7 +2,7 @@
 1. 自洽计算获取CHGCAR文件
 1. vaspkit获取KPOINTS文件
 1. 能带非自洽计算（非必要，可选）
-1. 态密度计算
+1. 态密度非自洽计算
 1. vaspkit后处理态密度数据
 1. origin绘图
 
@@ -56,7 +56,37 @@ EMAX = 10
 NEDOS  = 801   #这个应该是DOS的采点个数，弄高一点无所谓。
 ```
 
+- **态密度非自洽计算输出文件**
 
+```
+.
+├── AECCAR0
+├── AECCAR1
+├── AECCAR2
+├── CHG
+├── CHGCAR
+├── CONTCAR
+├── DOSCAR
+├── EIGENVAL
+├── INCAR
+├── KPOINTS
+├── LOCPOT
+├── OSZICAR
+├── OUTCAR
+├── PCDAT
+├── POSCAR
+├── POTCAR
+├── PROCAR
+├── REPORT
+├── slurm-2678854.out
+├── sub.sh
+├── vasprun.xml
+├── WAVECAR
+└── XDATCAR
+```
+
+
+# vaspkit后处理态密度数据
 
 
 
