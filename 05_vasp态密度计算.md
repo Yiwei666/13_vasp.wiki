@@ -157,6 +157,19 @@ vaspkit --> 11 --> 113
 
 # origin绘图
 
+将上述vaspkit导出的PDOS文件用于绘图，输出文件包含了每种元素的上/下自旋的态密度，对于闭壳层，绘制一种即可
+
+```
+├── PDOS_C_DW.dat
+├── PDOS_C_UP.dat
+├── PDOS_S_DW.dat
+├── PDOS_S_UP.dat
+├── PDOS_V_DW.dat
+├── PDOS_V_UP.dat
+```
+
+
+
 
 
 # 参考资料
