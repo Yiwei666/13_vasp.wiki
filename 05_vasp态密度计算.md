@@ -96,7 +96,7 @@ vaspkit --> 11 --> 113
 
 - **vaspkit读取文件和输出文件**
 
-读取文件：INCAR，DOSCAR，POSCAR 等文件
+读取文件：INCAR，DOSCAR，PROCAR 等文件
 
 ```
  -->> (01) Reading Input Parameters From INCAR File...
@@ -119,6 +119,32 @@ vaspkit --> 11 --> 113
  -->> (10) Written IPDOS_C_UP/DW.dat Files!
 ```
 
+- **vaspkit导出的态密度相关数据文件**
+
+```
+.
+├── CHGCAR
+├── DOSCAR
+├── FERMI_ENERGY
+├── INCAR
+├── IPDOS_C_DW.dat
+├── IPDOS_C_UP.dat
+├── IPDOS_S_DW.dat
+├── IPDOS_S_UP.dat
+├── IPDOS_V_DW.dat
+├── IPDOS_V_UP.dat
+├── KPOINTS
+├── OUTCAR
+├── PDOS_C_DW.dat
+├── PDOS_C_UP.dat
+├── PDOS_S_DW.dat
+├── PDOS_S_UP.dat
+├── PDOS_V_DW.dat
+├── PDOS_V_UP.dat
+├── POSCAR
+├── POTCAR
+└── PROCAR
+```
 
 
 # 参考资料
