@@ -440,5 +440,6 @@ K-Label    Coordinate of high-symmetry k-point in band-structure plots
 - vaspkit新手必读：http://vaspkit.cn/index.php/66.html
 - vaspkit中文官方文档（0.73版本）：https://tamaswells.github.io/VASPKIT_manual/manual0.73/vaspkit-manual-0.73.html#header-n402
 - vaspkit英文tutorial：https://vaspkit.com/tutorials.html#band-structure
+- 大师兄科研网：https://lvaspthw.readthedocs.io/en/latest/LVASPTHW/Ex_06/
 
 
