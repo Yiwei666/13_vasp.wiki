@@ -6,7 +6,16 @@
 1. vaspkit后处理态密度数据
 1. origin绘图
 
-# 态密度计算
+# 自洽计算获取CHGCAR文件
+
+参考能带计算
+
+# vaspkit获取KPOINTS文件
+
+参考能带计算
+
+
+# 态密度非自洽计算
 
 态密度计算需要如下文件：INCAR、POSCAR、POTCAR、KPOINTS、CHGCAR，上述文件中除INCAR文件外，其余文件与能带计算均相同。
 
@@ -146,8 +155,12 @@ vaspkit --> 11 --> 113
 └── PROCAR
 ```
 
+# origin绘图
+
+
 
 # 参考资料
 
 - VASP+vaspkit计算能带结构+态密度：https://zhuanlan.zhihu.com/p/526969630
+
 
